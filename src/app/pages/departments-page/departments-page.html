@@ -1,0 +1,17 @@
+<div class="departments-page">
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content" appScrollReveal="fade-up">
+      <span class="page-badge">{{ i18n.t('nav.departments') }}</span>
+      <h1>{{ i18n.t('departments.page.heading') }}</h1>
+      <p>{{ i18n.t('departments.page.subtitle') }}</p>
+    </div>
+    <div class="page-hero-wave">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0,30 Q360,60 720,30 Q1080,0 1440,30 L1440,60 L0,60 Z" fill="var(--white)"/>
+      </svg>
+    </div>
+  </section>
+
+  <app-departments [showDetails]="true"></app-departments>
+</div>

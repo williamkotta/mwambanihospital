@@ -1,0 +1,43 @@
+<div class="whatsapp-widget">
+  <!-- Chat Popup -->
+  @if (isOpen()) {
+    <div class="chat-popup">
+      <div class="chat-header">
+        <div class="agent-avatar">
+          <img src="assets/icons/whatsapp-white.svg" alt="WhatsApp" width="22" height="22" />
+        </div>
+        <div class="agent-info">
+          <span class="agent-name">{{ businessName }}</span>
+          <span class="agent-status">
+            <span class="status-dot"></span>
+            {{ 'whatsapp.online' | translate }}
+          </span>
+        </div>
+        <button class="chat-close" (click)="toggle()">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <div class="chat-body">
+        <div class="chat-bubble">
+          <p>{{ 'whatsapp.greeting' | translate }}</p>
+        </div>
+      </div>
+      <div class="chat-footer">
+        <button class="btn-start-chat" (click)="startChat()">
+          <img src="assets/icons/whatsapp-white.svg" alt="WhatsApp" width="18" height="18" />
+          {{ 'whatsapp.startChat' | translate }}
+        </button>
+      </div>
+    </div>
+  }
+
+  <!-- Floating Button -->
+  <button class="whatsapp-fab" (click)="toggle()" [class.active]="isOpen()">
+    @if (isOpen()) {
+      <span class="material-symbols-outlined">close</span>
+    } @else {
+      <img src="assets/icons/whatsapp-white.svg" alt="WhatsApp" width="28" height="28" />
+    }
+    <span class="pulse-ring"></span>
+  </button>
+</div>

@@ -1,0 +1,41 @@
+<section class="departments" id="departments">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">{{ i18n.t('departments.tag') }}</span>
+      <h2>{{ i18n.t('departments.title') }}</h2>
+      <p>{{ i18n.t('departments.subtitle') }}</p>
+    </div>
+
+    <div class="departments-grid">
+      @for (dept of departments; track dept.id) {
+        <article class="department-card">
+          <div class="department-photo">
+            <img [src]="dept.image" [alt]="i18n.t(dept.nameKey)" loading="lazy" />
+            <span class="department-icon" [style.background]="dept.color">
+              <span class="material-symbols-outlined">{{ dept.icon }}</span>
+            </span>
+          </div>
+          <div class="department-body">
+            <span class="department-subtitle" [style.color]="dept.color">{{ i18n.t(dept.subtitleKey) }}</span>
+            <h3>{{ i18n.t(dept.nameKey) }}</h3>
+            <p>{{ i18n.t(dept.descKey) }}</p>
+
+            @if (showDetails) {
+              <ul class="department-services">
+                @for (item of dept.subServices; track item) {
+                  <li>{{ item }}</li>
+                }
+              </ul>
+            }
+          </div>
+        </article>
+      }
+    </div>
+
+    @if (showViewAll) {
+      <div class="departments-cta">
+        <a routerLink="/departments" class="btn-primary">{{ i18n.t('departments.viewAll') }}</a>
+      </div>
+    }
+  </div>
+</section>

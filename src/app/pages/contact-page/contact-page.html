@@ -1,0 +1,17 @@
+<div class="contact-page">
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content" appScrollReveal="fade-up">
+      <span class="page-badge">{{ i18n.t('nav.contact') }}</span>
+      <h1>{{ i18n.t('contact.page.heading') }}</h1>
+      <p>{{ i18n.t('contact.page.subtitle') }}</p>
+    </div>
+    <div class="page-hero-wave">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0,30 Q360,60 720,30 Q1080,0 1440,30 L1440,60 L0,60 Z" fill="var(--bg)"/>
+      </svg>
+    </div>
+  </section>
+
+  <app-contact [showMap]="true"></app-contact>
+</div>

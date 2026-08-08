@@ -1,0 +1,48 @@
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <!-- Image Side -->
+      <div class="about-image">
+        <div class="image-card main-image">
+          <img src="assets/images/departments/outpatient.jpg" alt="Mwambani Hospital outpatient care" />
+        </div>
+        <div class="image-card accent-image">
+          <img src="assets/images/departments/rch.jpg" alt="Mwambani Hospital maternal and child health" />
+        </div>
+        <div class="experience-badge">
+          <span class="badge-number">{{ yearsOfService }}+</span>
+          <span class="badge-text">Years of<br>Service</span>
+        </div>
+      </div>
+
+      <!-- Content Side -->
+      <div class="about-content">
+        <span class="section-tag">{{ i18n.t('about.tag') }}</span>
+        <h2>{{ i18n.t('about.title') }}</h2>
+        <p class="about-desc">{{ i18n.t('about.body1') }}</p>
+        <p class="about-desc">{{ i18n.t('about.body2') }}</p>
+
+        <div class="mission-vision">
+          <div class="mv-card">
+            <span class="material-symbols-outlined mv-icon">flag</span>
+            <div>
+              <h4>{{ i18n.t('about.mission.title') }}</h4>
+              <p>{{ i18n.t('about.mission.text') }}</p>
+            </div>
+          </div>
+          <div class="mv-card">
+            <span class="material-symbols-outlined mv-icon">visibility</span>
+            <div>
+              <h4>{{ i18n.t('about.vision.title') }}</h4>
+              <p>{{ i18n.t('about.vision.text') }}</p>
+            </div>
+          </div>
+        </div>
+
+        @if (showCta) {
+          <a routerLink="/about" class="btn-primary">{{ i18n.t('about.cta') }}</a>
+        }
+      </div>
+    </div>
+  </div>
+</section>

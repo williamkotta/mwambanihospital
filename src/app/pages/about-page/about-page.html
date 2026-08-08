@@ -1,0 +1,61 @@
+<div class="about-page">
+
+  <!-- Hero Banner -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content" appScrollReveal="fade-up">
+      <span class="page-badge">{{ i18n.t('nav.about') }}</span>
+      <h1>{{ i18n.t('about.page.heading') }}</h1>
+      <p>{{ i18n.t('about.page.subtitle') }}</p>
+    </div>
+    <div class="page-hero-wave">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0,30 Q360,60 720,30 Q1080,0 1440,30 L1440,60 L0,60 Z" fill="var(--bg)"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- History -->
+  <section class="history-section">
+    <div class="container">
+      <div class="history-grid" appScrollReveal="fade-up">
+        <div class="history-content">
+          <span class="page-badge light-badge">{{ i18n.t('about.history.title') }}</span>
+          <p>{{ i18n.t('about.history.text1') }}</p>
+          <p>{{ i18n.t('about.history.text2') }}</p>
+        </div>
+        <div class="history-badge">
+          <span class="badge-num">{{ yearsOfService }}+</span>
+          <span class="badge-lbl">Years of Service</span>
+          <span class="badge-since">Since {{ foundedYear }}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="mv-section">
+    <div class="container">
+      <div class="mv-grid" appScrollReveal="fade-up">
+        <div class="mv-card">
+          <div class="mv-icon-wrap">
+            <span class="material-symbols-outlined">flag</span>
+          </div>
+          <h3>{{ i18n.t('about.mission.title') }}</h3>
+          <p>{{ i18n.t('about.mission.text') }}</p>
+        </div>
+        <div class="mv-card">
+          <div class="mv-icon-wrap accent">
+            <span class="material-symbols-outlined">visibility</span>
+          </div>
+          <h3>{{ i18n.t('about.vision.title') }}</h3>
+          <p>{{ i18n.t('about.vision.text') }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership -->
+  <app-doctors [leadershipOnly]="true" [showViewAll]="true"></app-doctors>
+
+</div>

@@ -1,0 +1,23 @@
+<section class="cta-banner">
+  <div class="cta-overlay"></div>
+  <div class="container">
+    <div class="cta-content">
+      <h2>{{ i18n.t('cta.title') }}</h2>
+      <p>{{ i18n.t('cta.subtitle') }}</p>
+      <div class="cta-actions">
+        <a [href]="'tel:' + phone" class="btn-primary">
+          <span class="material-symbols-outlined">call</span>
+          {{ i18n.t('cta.call') }}
+        </a>
+        <button class="btn-whatsapp" (click)="openWhatsApp()">
+          <img src="assets/icons/whatsapp-white.svg" alt="" width="20" height="20" />
+          {{ i18n.t('cta.whatsapp') }}
+        </button>
+        <a [href]="mapsUrl" target="_blank" rel="noopener noreferrer" class="btn-outline">
+          <span class="material-symbols-outlined">location_on</span>
+          {{ i18n.t('cta.visit') }}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

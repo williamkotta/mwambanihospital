@@ -1,0 +1,59 @@
+:host { display: block; }
+
+.contact-page { overflow-x: hidden; }
+
+.page-badge {
+  display: inline-block;
+  padding: 0.25rem 0.875rem;
+  border-radius: 50px;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 1rem;
+}
+
+.page-hero {
+  position: relative;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dk) 100%);
+  color: #fff;
+  padding: 6rem 1.5rem 4rem;
+  text-align: center;
+  overflow: hidden;
+}
+
+.page-hero-bg {
+  position: absolute;
+  inset: 0;
+  background: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><circle cx="30" cy="30" r="1" fill="rgba(255,255,255,0.06)"/></svg>');
+  pointer-events: none;
+}
+
+.page-hero-content {
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto;
+
+  h1 {
+    font-size: clamp(1.75rem, 5vw, 2.75rem);
+    font-weight: 800;
+    margin-bottom: 0.75rem;
+    line-height: 1.2;
+  }
+
+  p {
+    font-size: 1.125rem;
+    color: rgba(255,255,255,0.85);
+  }
+}
+
+.page-hero-wave {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 60px;
+  svg { width: 100%; height: 100%; }
+}

@@ -1,0 +1,24 @@
+<section class="insurance">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">{{ i18n.t('insurance.tag') }}</span>
+      <h2>{{ i18n.t('insurance.title') }}</h2>
+      <p>{{ i18n.t('insurance.subtitle') }}</p>
+    </div>
+
+    <div class="insurance-strip">
+      @for (item of insurers; track item.id) {
+        <div class="insurance-item">
+          @if (item.logo) {
+            <img [src]="item.logo" [alt]="item.name" loading="lazy" />
+          } @else {
+            <span class="insurance-icon">
+              <span class="material-symbols-outlined">{{ item.icon }}</span>
+            </span>
+          }
+          <span class="insurance-name">{{ item.name }}</span>
+        </div>
+      }
+    </div>
+  </div>
+</section>

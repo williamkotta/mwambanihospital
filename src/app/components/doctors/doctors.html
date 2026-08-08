@@ -1,0 +1,27 @@
+<section class="doctors" id="doctors">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">{{ i18n.t('doctors.tag') }}</span>
+      <h2>{{ i18n.t('doctors.title') }}</h2>
+      <p>{{ i18n.t('doctors.subtitle') }}</p>
+    </div>
+
+    <div class="doctors-grid">
+      @for (doc of doctors; track doc.id) {
+        <article class="doctor-card">
+          <div class="doctor-photo">
+            <img [src]="doc.image" [alt]="doc.name" loading="lazy" />
+          </div>
+          <h3 class="doctor-name">{{ doc.name }}</h3>
+          <p class="doctor-role">{{ doc.role }}</p>
+        </article>
+      }
+    </div>
+
+    @if (showViewAll) {
+      <div class="doctors-cta">
+        <a routerLink="/doctors" class="btn-primary">{{ i18n.t('doctors.viewAll') }}</a>
+      </div>
+    }
+  </div>
+</section>

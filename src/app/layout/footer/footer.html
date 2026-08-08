@@ -1,0 +1,68 @@
+<footer class="footer-section">
+  <div class="footer-bg-grid"></div>
+  <div class="footer-container">
+
+    <div appScrollReveal="fade-up" class="footer-grid">
+
+      <!-- Brand Column -->
+      <div class="footer-brand">
+        <a routerLink="/" class="footer-logo-wrapper">
+          <svg class="footer-logo-mark" viewBox="0 0 40 40" fill="none">
+            <circle cx="20" cy="20" r="20" fill="#fff" />
+            <path d="M20 10v20M10 20h20" stroke="#0B5FA5" stroke-width="6" stroke-linecap="round" />
+          </svg>
+          <span class="footer-logo-text">Mwambani Hospital</span>
+        </a>
+        <p class="footer-address">{{ i18n.t('footer.about') }}</p>
+        <div class="footer-contact-info">
+          <p class="footer-contact-line">
+            <span class="footer-contact-label">{{ i18n.t('contact.emailLabel') }}:</span> {{ email }}
+          </p>
+          <p class="footer-contact-line">
+            <span class="footer-contact-label">{{ i18n.t('contact.phoneLabel') }}:</span> {{ phone }}
+          </p>
+        </div>
+      </div>
+
+      <!-- Quick Links Column -->
+      <div>
+        <h4 class="footer-col-title">{{ i18n.t('footer.quickLinks') }}</h4>
+        <ul class="footer-col-list">
+          <li><a routerLink="/about" class="footer-col-link">{{ i18n.t('nav.about') }}</a></li>
+          <li><a routerLink="/services" class="footer-col-link">{{ i18n.t('nav.services') }}</a></li>
+          <li><a routerLink="/doctors" class="footer-col-link">{{ i18n.t('nav.doctors') }}</a></li>
+          <li><a routerLink="/contact" class="footer-col-link">{{ i18n.t('nav.contact') }}</a></li>
+        </ul>
+      </div>
+
+      <!-- Departments Column -->
+      <div>
+        <h4 class="footer-col-title">{{ i18n.t('footer.departments') }}</h4>
+        <ul class="footer-col-list">
+          @for (dept of departments; track dept.id) {
+            <li><a routerLink="/departments" class="footer-col-link">{{ i18n.t(dept.nameKey) }}</a></li>
+          }
+        </ul>
+      </div>
+
+      <!-- Get In Touch Column -->
+      <div>
+        <h4 class="footer-col-title">{{ i18n.t('footer.getInTouch') }}</h4>
+        <ul class="footer-col-list">
+          <li><a [href]="'tel:' + phoneHref" class="footer-col-link">{{ phone }}</a></li>
+          <li><a [href]="'mailto:' + email" class="footer-col-link">{{ email }}</a></li>
+          <li>
+            <a href="https://wa.me/255784573285" target="_blank" rel="noopener noreferrer" class="footer-col-link">
+              WhatsApp
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div appScrollReveal="fade" class="footer-bottom">
+      <p class="footer-bottom-text">{{ i18n.t('footer.commitment') }}</p>
+      <p class="footer-copyright">© {{ currentYear }} {{ i18n.t('footer.copyright') }}</p>
+    </div>
+  </div>
+</footer>

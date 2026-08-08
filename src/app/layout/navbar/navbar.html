@@ -1,0 +1,106 @@
+<header class="header-bar" [class.header-scrolled]="scrolled()">
+  <div class="header-bg-grid"></div>
+  <div class="header-inner">
+    <div class="header-row">
+
+      <a routerLink="/" class="header-logo">
+        <svg class="header-logo-mark" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="20" fill="#fff" />
+          <path d="M20 10v20M10 20h20" stroke="#0B5FA5" stroke-width="6" stroke-linecap="round" />
+        </svg>
+        <span class="header-logo-text">
+          <strong>Mwambani</strong>
+          <small>Hospital</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav">
+        <a routerLink="/" class="nav-link" [class.nav-active]="getActiveLink() === 'home'">
+          {{ i18n.t('nav.home') }}
+        </a>
+        <a routerLink="/about" class="nav-link" [class.nav-active]="getActiveLink() === 'about'">
+          {{ i18n.t('nav.about') }}
+        </a>
+        <a routerLink="/departments" class="nav-link" [class.nav-active]="getActiveLink() === 'departments'">
+          {{ i18n.t('nav.departments') }}
+        </a>
+        <a routerLink="/services" class="nav-link" [class.nav-active]="getActiveLink() === 'services'">
+          {{ i18n.t('nav.services') }}
+        </a>
+        <a routerLink="/doctors" class="nav-link" [class.nav-active]="getActiveLink() === 'doctors'">
+          {{ i18n.t('nav.doctors') }}
+        </a>
+        <a routerLink="/contact" class="nav-link" [class.nav-active]="getActiveLink() === 'contact'">
+          {{ i18n.t('nav.contact') }}
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <button (click)="themeService.toggle()" class="theme-btn"
+          [attr.aria-label]="themeService.isDark() ? 'Switch to light mode' : 'Switch to dark mode'">
+          @if (themeService.isDark()) {
+            <svg class="theme-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+            </svg>
+          } @else {
+            <svg class="theme-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+            </svg>
+          }
+        </button>
+
+        <div class="lang-dropdown">
+          <button (click)="toggleLanguageDropdown($event)" class="lang-btn">
+            <span class="lang-flag">{{ i18n.currentLanguageOption().flag }}</span>
+            <span class="lang-name">{{ i18n.currentLanguageOption().nativeName }}</span>
+            <svg class="lang-chevron" [class.rotated]="langDropdownOpen()" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+
+          @if (langDropdownOpen()) {
+            <div class="lang-panel">
+              @for (lang of i18n.languages; track lang.code) {
+                <button (click)="selectLanguage(lang.code)" class="lang-option"
+                  [class.lang-active]="i18n.currentLanguage() === lang.code">
+                  <span class="lang-option-flag">{{ lang.flag }}</span>
+                  <span>{{ lang.nativeName }}</span>
+                  @if (i18n.currentLanguage() === lang.code) {
+                    <svg class="lang-check" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                    </svg>
+                  }
+                </button>
+              }
+            </div>
+          }
+        </div>
+
+        <button (click)="toggleMobileMenu()" class="mobile-menu-btn" aria-label="Toggle menu">
+          @if (!mobileMenuOpen()) {
+            <svg class="menu-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          } @else {
+            <svg class="menu-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          }
+        </button>
+      </div>
+    </div>
+
+    @if (mobileMenuOpen()) {
+      <div class="mobile-nav">
+        <nav class="mobile-nav-list">
+          <a routerLink="/" (click)="mobileMenuOpen.set(false)" class="mobile-nav-link" [class.nav-active]="getActiveLink() === 'home'">{{ i18n.t('nav.home') }}</a>
+          <a routerLink="/about" (click)="mobileMenuOpen.set(false)" class="mobile-nav-link" [class.nav-active]="getActiveLink() === 'about'">{{ i18n.t('nav.about') }}</a>
+          <a routerLink="/departments" (click)="mobileMenuOpen.set(false)" class="mobile-nav-link" [class.nav-active]="getActiveLink() === 'departments'">{{ i18n.t('nav.departments') }}</a>
+          <a routerLink="/services" (click)="mobileMenuOpen.set(false)" class="mobile-nav-link" [class.nav-active]="getActiveLink() === 'services'">{{ i18n.t('nav.services') }}</a>
+          <a routerLink="/doctors" (click)="mobileMenuOpen.set(false)" class="mobile-nav-link" [class.nav-active]="getActiveLink() === 'doctors'">{{ i18n.t('nav.doctors') }}</a>
+          <a routerLink="/contact" (click)="mobileMenuOpen.set(false)" class="mobile-nav-link" [class.nav-active]="getActiveLink() === 'contact'">{{ i18n.t('nav.contact') }}</a>
+        </nav>
+      </div>
+    }
+  </div>
+</header>

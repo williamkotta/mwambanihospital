@@ -1,0 +1,21 @@
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">{{ i18n.t('services.tag') }}</span>
+      <h2>{{ i18n.t('services.title') }}</h2>
+      <p>{{ i18n.t('services.subtitle') }}</p>
+    </div>
+
+    <div class="services-grid">
+      @for (service of services; track service.id) {
+        <div class="service-card">
+          <div class="service-icon" [style.background]="service.color + '18'" [style.color]="service.color">
+            <span class="material-symbols-outlined">{{ service.icon }}</span>
+          </div>
+          <h3 class="service-name">{{ i18n.t(service.nameKey) }}</h3>
+          <p>{{ i18n.t(service.descKey) }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>
