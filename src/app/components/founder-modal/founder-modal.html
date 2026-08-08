@@ -1,0 +1,30 @@
+@if (visible()) {
+  <div class="founder-backdrop" (click)="dismiss()">
+    <div class="founder-card" (click)="$event.stopPropagation()">
+      <button class="founder-close" (click)="dismiss()" aria-label="Close">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+
+      <div class="founder-banner">
+        <div class="founder-banner-grid"></div>
+        <div class="founder-photo-wrap">
+          <img src="assets/ceo.png" alt="Askofu Gervas Nyaisonga" class="founder-photo" />
+        </div>
+      </div>
+
+      <div class="founder-body">
+        <span class="section-tag">Ujumbe Kutoka kwa Mwanzilishi</span>
+        <h3 class="founder-name">Askofu Gervas Nyaisonga</h3>
+        <p class="founder-role">Founder &amp; CEO, Mwambani Hospital</p>
+
+        <blockquote class="founder-quote">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <p>Ndipo nuru yako itakutangulia; utukufu wa Bwana utakutafuata nyuma ukulinde.</p>
+          <cite>— Isaya 58:8</cite>
+        </blockquote>
+
+        <button class="btn-primary founder-cta" (click)="dismiss()">Endelea Tovutini</button>
+      </div>
+    </div>
+  </div>
+}

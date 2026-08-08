@@ -8,7 +8,7 @@ export const TRANSLATIONS: TranslationMap = {
     'nav.about': 'About Us',
     'nav.departments': 'Departments',
     'nav.services': 'Services',
-    'nav.doctors': 'Our Doctors',
+    'nav.doctors': 'Our Team',
     'nav.contact': 'Contact Us',
 
     // 404
@@ -98,10 +98,10 @@ export const TRANSLATIONS: TranslationMap = {
 
     // Doctors / Team
     'doctors.tag': 'Meet Our Team',
-    'doctors.title': 'Our Doctors & Staff',
+    'doctors.title': 'Our Team',
     'doctors.subtitle': 'Committed, skilled professionals guided by recognition of human dignity.',
     'doctors.viewAll': 'Meet the Full Team',
-    'doctors.page.heading': 'Our Doctors & Staff',
+    'doctors.page.heading': 'Our Team',
     'doctors.page.subtitle': 'The people behind Mwambani Hospital\'s care, every single day.',
 
     // Insurance
@@ -159,7 +159,7 @@ export const TRANSLATIONS: TranslationMap = {
     'nav.about': 'Kuhusu Sisi',
     'nav.departments': 'Idara',
     'nav.services': 'Huduma',
-    'nav.doctors': 'Madaktari Wetu',
+    'nav.doctors': 'Timu Yetu',
     'nav.contact': 'Wasiliana Nasi',
 
     // 404
@@ -249,10 +249,10 @@ export const TRANSLATIONS: TranslationMap = {
 
     // Doctors / Team
     'doctors.tag': 'Kutana na Timu Yetu',
-    'doctors.title': 'Madaktari na Wafanyakazi Wetu',
+    'doctors.title': 'Timu Yetu',
     'doctors.subtitle': 'Wataalamu wenye ujuzi na kujitoa, wakiongozwa na utambuzi wa heshima ya binadamu.',
     'doctors.viewAll': 'Ona Timu Yote',
-    'doctors.page.heading': 'Madaktari na Wafanyakazi Wetu',
+    'doctors.page.heading': 'Timu Yetu',
     'doctors.page.subtitle': 'Watu walio nyuma ya huduma za Hospitali ya Mwambani, kila siku.',
 
     // Insurance

@@ -1,0 +1,161 @@
+.founder-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(6, 20, 38, .72);
+  backdrop-filter: blur(6px);
+  animation: backdrop-in 400ms ease both;
+}
+
+@keyframes backdrop-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.founder-card {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0,0,0,.4);
+  animation: card-in 450ms cubic-bezier(.34,1.56,.64,1) both;
+}
+
+@keyframes card-in {
+  from { opacity: 0; transform: scale(.9) translateY(16px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.founder-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 3;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,.2);
+  color: #fff;
+  backdrop-filter: blur(4px);
+  transition: background .3s;
+
+  &:hover { background: rgba(255,255,255,.35); }
+
+  .material-symbols-outlined { font-size: 20px; }
+}
+
+.founder-banner {
+  position: relative;
+  height: 96px;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dk) 100%);
+  // No overflow: hidden here -- .founder-photo-wrap deliberately hangs
+  // below this banner's own box to straddle the banner/body boundary.
+  // .founder-card's overflow: hidden still clips it at the card edge.
+}
+
+.founder-banner-grid {
+  position: absolute;
+  inset: 0;
+  opacity: 0.08;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.6) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.6) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.founder-photo-wrap {
+  position: absolute;
+  left: 50%;
+  bottom: -68px;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  padding: 5px;
+  background: var(--white);
+  box-shadow: 0 10px 28px rgba(0,0,0,.3);
+}
+
+.founder-photo {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 15%;
+}
+
+.founder-body {
+  padding: 80px 32px 32px;
+  text-align: center;
+}
+
+.founder-name {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin: 4px 0 2px;
+}
+
+.founder-role {
+  font-size: .8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  margin-bottom: 24px;
+}
+
+.founder-quote {
+  position: relative;
+  background: var(--bg);
+  border-radius: var(--radius);
+  padding: 24px 20px 18px;
+  margin-bottom: 24px;
+  border-left: 3px solid var(--accent);
+
+  .quote-mark {
+    position: absolute;
+    top: -6px;
+    left: 14px;
+    font-size: 3rem;
+    line-height: 1;
+    font-family: Georgia, serif;
+    color: var(--accent);
+    opacity: .5;
+  }
+
+  p {
+    font-size: .95rem;
+    font-style: italic;
+    color: var(--text);
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+
+  cite {
+    display: block;
+    font-size: .78rem;
+    font-style: normal;
+    font-weight: 700;
+    color: var(--primary);
+  }
+}
+
+.founder-cta {
+  width: 100%;
+  justify-content: center;
+}
+
+@media (max-width: 420px) {
+  .founder-body { padding: 60px 22px 26px; }
+}

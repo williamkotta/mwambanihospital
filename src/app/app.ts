@@ -4,12 +4,14 @@ import { Navbar } from './layout/navbar/navbar';
 import { Footer } from './layout/footer/footer';
 import { WhatsappChat } from './components/whatsapp-chat/whatsapp-chat';
 import { SplashScreen } from './components/splash-screen/splash-screen';
+import { FounderModal } from './components/founder-modal/founder-modal';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Navbar, Footer, WhatsappChat, SplashScreen],
+  imports: [RouterOutlet, Navbar, Footer, WhatsappChat, SplashScreen, FounderModal],
   template: `
     <app-splash-screen></app-splash-screen>
+    <app-founder-modal></app-founder-modal>
     <app-navbar></app-navbar>
     <main>
       <router-outlet />
