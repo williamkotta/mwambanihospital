@@ -29,6 +29,11 @@ export class Hero implements OnInit, OnDestroy {
     { badgeKey: 'hero.slide2.badge', titleKey: 'hero.slide2.title', subtitleKey: 'hero.slide2.subtitle', image: 'assets/images/departments/radiology.jpg' },
     { badgeKey: 'hero.slide3.badge', titleKey: 'hero.slide3.title', subtitleKey: 'hero.slide3.subtitle', image: 'assets/images/departments/laboratory.jpg' },
     { badgeKey: 'hero.slide4.badge', titleKey: 'hero.slide4.title', subtitleKey: 'hero.slide4.subtitle', image: 'assets/images/departments/rch.jpg' },
+    { badgeKey: 'hero.slide5.badge', titleKey: 'hero.slide5.title', subtitleKey: 'hero.slide5.subtitle', image: 'assets/images/departments/outpatient.jpg' },
+    { badgeKey: 'hero.slide6.badge', titleKey: 'hero.slide6.title', subtitleKey: 'hero.slide6.subtitle', image: 'assets/images/departments/outpatient.jpg' },
+    { badgeKey: 'hero.slide7.badge', titleKey: 'hero.slide7.title', subtitleKey: 'hero.slide7.subtitle', image: 'assets/images/departments/rch.jpg' },
+    { badgeKey: 'hero.slide8.badge', titleKey: 'hero.slide8.title', subtitleKey: 'hero.slide8.subtitle', image: 'assets/images/departments/radiology.jpg' },
+    { badgeKey: 'hero.slide9.badge', titleKey: 'hero.slide9.title', subtitleKey: 'hero.slide9.subtitle', image: 'assets/images/departments/laboratory.jpg' },
   ];
 
   ngOnInit() {
