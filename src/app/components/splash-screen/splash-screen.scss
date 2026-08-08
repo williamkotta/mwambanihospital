@@ -1,4 +1,13 @@
-:host { display: contents; }
+:host {
+  display: contents;
+  // Sampled from Mwambani Hospital's own real NHIF logo asset
+  // (src/assets/insurance/nhif.jpeg) -- NHIF's identity is a glossy blue
+  // globe, light sky-blue highlight fading through royal blue to navy.
+  --nhif-blue-light: #4f8fd6;
+  --nhif-blue-mid:   #1d5fa8;
+  --nhif-blue-deep:  #0d3d75;
+  --nhif-blue-navy:  #062a52;
+}
 
 .splash {
   position: fixed;
@@ -8,7 +17,14 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dk) 100%);
+  background: linear-gradient(-45deg,
+    var(--nhif-blue-navy) 0%,
+    var(--nhif-blue-deep) 30%,
+    var(--nhif-blue-mid) 55%,
+    var(--nhif-blue-light) 75%,
+    var(--nhif-blue-deep) 100%);
+  background-size: 300% 300%;
+  animation: gradient-pan 7s ease-in-out infinite;
   opacity: 1;
   transition: opacity 5000ms cubic-bezier(.4,0,.2,1), transform 5000ms cubic-bezier(.4,0,.2,1);
 
@@ -17,6 +33,12 @@
     transform: scale(1.04);
     pointer-events: none;
   }
+}
+
+@keyframes gradient-pan {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
 
 .splash-grid {
@@ -40,7 +62,7 @@
   &.glow-a {
     width: 420px;
     height: 420px;
-    background: var(--secondary);
+    background: var(--nhif-blue-light);
     top: -120px;
     left: -100px;
     animation: drift-a 9s ease-in-out infinite;
@@ -49,7 +71,7 @@
   &.glow-b {
     width: 360px;
     height: 360px;
-    background: var(--accent);
+    background: #cfe6ff;
     bottom: -140px;
     right: -100px;
     animation: drift-b 11s ease-in-out infinite;

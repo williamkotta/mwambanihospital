@@ -1,13 +1,12 @@
 export interface InsuranceItem {
   id: string;
   name: string;
-  logo: string | null;
-  icon?: string;
+  logo: string;
 }
 
 export const INSURANCE: InsuranceItem[] = [
-  { id: 'nhif', name: 'NHIF', logo: 'assets/insurance/nhif.jpeg' },
-  { id: 'shanta', name: 'SHANTA', logo: 'assets/insurance/shanta.png' },
-  { id: 'nssf', name: 'NSSF', logo: 'assets/insurance/nssf.jpeg' },
-  { id: 'cash', name: 'Cash Payment', logo: null, icon: 'payments' },
+  { id: 'nhif', name: 'NHIF', logo: 'assets/insurance/nhif.png' },
+  { id: 'shanta', name: 'Shanta Gold', logo: 'assets/insurance/shanta-gold.png' },
+  { id: 'nssf', name: 'NSSF', logo: 'assets/insurance/nssf.png' },
+  { id: 'crdb', name: 'CRDB Bank', logo: 'assets/insurance/crdb.png' },
 ];

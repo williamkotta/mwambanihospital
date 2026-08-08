@@ -1,7 +1,8 @@
 import { Component, signal, OnInit } from '@angular/core';
 
 const MIN_VISIBLE_MS = 1400;
-const FADE_OUT_MS = 600;
+// Kept in sync with the opacity/transform transition duration in splash-screen.scss.
+const FADE_OUT_MS = 5000;
 
 @Component({
   selector: 'app-splash-screen',

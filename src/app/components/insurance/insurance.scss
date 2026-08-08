@@ -35,19 +35,6 @@
   }
 }
 
-.insurance-icon {
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-  background: rgba(22,163,74,.1);
-  color: var(--secondary);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  .material-symbols-outlined { font-size: 32px; }
-}
-
 .insurance-name {
   font-size: .85rem;
   font-weight: 700;

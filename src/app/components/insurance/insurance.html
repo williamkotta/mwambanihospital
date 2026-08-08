@@ -9,13 +9,7 @@
     <div class="insurance-strip">
       @for (item of insurers; track item.id) {
         <div class="insurance-item">
-          @if (item.logo) {
-            <img [src]="item.logo" [alt]="item.name" loading="lazy" />
-          } @else {
-            <span class="insurance-icon">
-              <span class="material-symbols-outlined">{{ item.icon }}</span>
-            </span>
-          }
+          <img [src]="item.logo" [alt]="item.name" loading="lazy" />
           <span class="insurance-name">{{ item.name }}</span>
         </div>
       }

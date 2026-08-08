@@ -7,8 +7,8 @@ export interface DoctorItem {
 }
 
 export const DOCTORS: DoctorItem[] = [
-  { id: 'sanga', name: 'Dr. Fr. Gilbert Sanga', role: 'General Surgeon — Medical Officer-in-Charge', image: 'assets/team/sanga.jpg', leadership: true },
-  { id: 'mpeli', name: 'Dr. Sr. Mpeli Mwakyelu', role: 'Obstetrics & Gynaecology', image: 'assets/team/mpeli.jpg', leadership: true },
+  { id: 'sanga', name: 'Dr. Fr. Gilbert Sanga', role: 'General Surgeon — Medical Officer-in-Charge', image: 'assets/team/sanga.png', leadership: true },
+  { id: 'mpeli', name: 'Dr. Sr. Mpeli Mwakyelu', role: 'Obstetrics & Gynaecology', image: 'assets/team/mpeli.png', leadership: true },
   { id: 'denis', name: 'Dr. Imani Denis', role: 'Medical Doctor', image: 'assets/team/denis.jpg' },
   { id: 'hamadi', name: 'Dr. Hamadi Reli', role: 'Medical Doctor', image: 'assets/team/hamadi.jpg' },
   { id: 'vasco', name: 'Vasco Lupembe', role: 'Medical Doctor', image: 'assets/team/vasco.jpg' },
