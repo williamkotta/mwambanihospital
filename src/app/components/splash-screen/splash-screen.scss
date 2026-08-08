@@ -100,21 +100,28 @@
 
 .splash-mark {
   position: relative;
-  width: 96px;
-  height: 96px;
+  width: 200px;
+  height: 200px;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 24px;
+  margin-bottom: 28px;
   animation: mark-in 700ms cubic-bezier(.34,1.56,.64,1) both;
+
+  @media (max-width: 480px) { width: 160px; height: 160px; }
 }
 
 .mark-svg {
-  width: 88px;
-  height: 88px;
-  filter: drop-shadow(0 8px 24px rgba(0,0,0,.25));
+  width: 184px;
+  height: 184px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #fff;
+  filter: drop-shadow(0 10px 30px rgba(0,0,0,.3));
   position: relative;
   z-index: 1;
+
+  @media (max-width: 480px) { width: 148px; height: 148px; }
 }
 
 .mark-ring {
